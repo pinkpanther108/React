@@ -1,2 +1,2 @@
 # React
-Projects w/ Claude
+Vibecoding
